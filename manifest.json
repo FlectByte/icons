@@ -1,0 +1,976 @@
+{
+  "schema_version": 1,
+  "description": "Squircle Icons artwork manifest; paths are relative to repository root.",
+  "apps": {
+    "7zip": {
+      "display_name": "7-Zip",
+      "light": "icons/light/7zip.png",
+      "dark": "icons/dark/7zip.png",
+      "exe": [
+        "7zFM.exe",
+        "7zG.exe"
+      ],
+      "shortcut_names": []
+    },
+    "adobe_acrobat_reader": {
+      "display_name": "Adobe Acrobat Reader",
+      "light": "icons/light/adobe_acrobat_reader.png",
+      "dark": "icons/dark/adobe_acrobat_reader.png",
+      "exe": [
+        "AcroRd32.exe",
+        "Acrobat.exe"
+      ],
+      "shortcut_names": []
+    },
+    "adobe_after_effects": {
+      "display_name": "Adobe After Effects",
+      "light": "icons/light/adobe_after_effects.png",
+      "dark": "icons/dark/adobe_after_effects.png",
+      "exe": [
+        "AfterFX.exe"
+      ],
+      "shortcut_names": []
+    },
+    "adobe_creative_cloud": {
+      "display_name": "Adobe Creative Cloud",
+      "light": "icons/light/adobe_creative_cloud.png",
+      "dark": "icons/dark/adobe_creative_cloud.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "adobe_illustrator": {
+      "display_name": "Adobe Illustrator",
+      "light": "icons/light/adobe_illustrator.png",
+      "dark": "icons/dark/adobe_illustrator.png",
+      "exe": [
+        "Illustrator.exe"
+      ],
+      "shortcut_names": []
+    },
+    "adobe_lightroom": {
+      "display_name": "Adobe Lightroom",
+      "light": "icons/light/adobe_lightroom.png",
+      "dark": "icons/dark/adobe_lightroom.png",
+      "exe": [
+        "Lightroom.exe"
+      ],
+      "shortcut_names": []
+    },
+    "adobe_photoshop": {
+      "display_name": "Adobe Photoshop",
+      "light": "icons/light/adobe_photoshop.png",
+      "dark": "icons/dark/adobe_photoshop.png",
+      "exe": [
+        "Photoshop.exe"
+      ],
+      "shortcut_names": []
+    },
+    "adobe_premiere_pro": {
+      "display_name": "Adobe Premiere Pro",
+      "light": "icons/light/adobe_premiere_pro.png",
+      "dark": "icons/dark/adobe_premiere_pro.png",
+      "exe": [
+        "Adobe Premiere Pro.exe"
+      ],
+      "shortcut_names": []
+    },
+    "amazon_prime_video": {
+      "display_name": "Amazon Prime Video",
+      "light": "icons/light/amazon_prime_video.png",
+      "dark": "icons/dark/amazon_prime_video.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "android_studio": {
+      "display_name": "Android Studio",
+      "light": "icons/light/android_studio.png",
+      "dark": "icons/dark/android_studio.png",
+      "exe": [
+        "studio64.exe"
+      ],
+      "shortcut_names": []
+    },
+    "apple_music": {
+      "display_name": "Apple Music",
+      "light": "icons/light/apple_music.png",
+      "dark": "icons/dark/apple_music.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "arc": {
+      "display_name": "Arc",
+      "light": "icons/light/arc.png",
+      "dark": "icons/dark/arc.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "audacity": {
+      "display_name": "Audacity",
+      "light": "icons/light/audacity.png",
+      "dark": "icons/dark/audacity.png",
+      "exe": [
+        "audacity.exe"
+      ],
+      "shortcut_names": []
+    },
+    "balena_etcher": {
+      "display_name": "Balena Etcher",
+      "light": "icons/light/balena_etcher.png",
+      "dark": "icons/dark/balena_etcher.png",
+      "exe": [
+        "balenaEtcher.exe"
+      ],
+      "shortcut_names": []
+    },
+    "battle.net": {
+      "display_name": "Battle.Net",
+      "light": "icons/light/battle.net.png",
+      "dark": "icons/dark/battle.net.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "blender": {
+      "display_name": "Blender",
+      "light": "icons/light/blender.png",
+      "dark": "icons/dark/blender.png",
+      "exe": [
+        "blender.exe"
+      ],
+      "shortcut_names": []
+    },
+    "brave": {
+      "display_name": "Brave",
+      "light": "icons/light/brave.png",
+      "dark": "icons/dark/brave.png",
+      "exe": [
+        "brave.exe"
+      ],
+      "shortcut_names": []
+    },
+    "calculator": {
+      "display_name": "Calculator",
+      "light": "icons/light/calculator.png",
+      "dark": "icons/dark/calculator.png",
+      "exe": [
+        "CalculatorApp.exe",
+        "Calculator.exe"
+      ],
+      "shortcut_names": []
+    },
+    "camera": {
+      "display_name": "Camera",
+      "light": "icons/light/camera.png",
+      "dark": "icons/dark/camera.png",
+      "exe": [
+        "WindowsCamera.exe"
+      ],
+      "shortcut_names": []
+    },
+    "canva": {
+      "display_name": "Canva",
+      "light": "icons/light/canva.png",
+      "dark": "icons/dark/canva.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "capcut": {
+      "display_name": "Capcut",
+      "light": "icons/light/capcut.png",
+      "dark": "icons/dark/capcut.png",
+      "exe": [
+        "CapCut.exe"
+      ],
+      "shortcut_names": []
+    },
+    "character_map": {
+      "display_name": "Character Map",
+      "light": "icons/light/character_map.png",
+      "dark": "icons/dark/character_map.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "chrome": {
+      "display_name": "Chrome",
+      "light": "icons/light/chrome.png",
+      "dark": "icons/dark/chrome.png",
+      "exe": [
+        "chrome.exe"
+      ],
+      "shortcut_names": []
+    },
+    "clipchamp": {
+      "display_name": "Clipchamp",
+      "light": "icons/light/clipchamp.png",
+      "dark": null,
+      "exe": [],
+      "shortcut_names": []
+    },
+    "clock": {
+      "display_name": "Clock",
+      "light": "icons/light/clock.png",
+      "dark": "icons/dark/clock.png",
+      "exe": [
+        "Time.exe"
+      ],
+      "shortcut_names": []
+    },
+    "command_prompt": {
+      "display_name": "Command Prompt",
+      "light": "icons/light/command_prompt.png",
+      "dark": "icons/dark/command_prompt.png",
+      "exe": [
+        "cmd.exe"
+      ],
+      "shortcut_names": []
+    },
+    "cpuz": {
+      "display_name": "CPU-Z",
+      "light": "icons/light/cpuz.png",
+      "dark": "icons/dark/cpuz.png",
+      "exe": [
+        "cpuz.exe"
+      ],
+      "shortcut_names": []
+    },
+    "cursor": {
+      "display_name": "Cursor",
+      "light": "icons/light/cursor.png",
+      "dark": "icons/dark/cursor.png",
+      "exe": [
+        "Cursor.exe"
+      ],
+      "shortcut_names": []
+    },
+    "davinci": {
+      "display_name": "DaVinci Resolve",
+      "light": "icons/light/davinci.png",
+      "dark": "icons/dark/davinci.png",
+      "exe": [
+        "Resolve.exe"
+      ],
+      "shortcut_names": []
+    },
+    "defender": {
+      "display_name": "Windows Security",
+      "light": "icons/light/defender.png",
+      "dark": "icons/dark/defender.png",
+      "exe": [
+        "SecHealthUI.exe"
+      ],
+      "shortcut_names": []
+    },
+    "discord": {
+      "display_name": "Discord",
+      "light": "icons/light/discord.png",
+      "dark": "icons/dark/discord.png",
+      "exe": [
+        "Discord.exe"
+      ],
+      "shortcut_names": []
+    },
+    "disney+": {
+      "display_name": "Disney+",
+      "light": "icons/light/disney+.png",
+      "dark": "icons/dark/disney+.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "dropbox": {
+      "display_name": "Dropbox",
+      "light": "icons/light/dropbox.png",
+      "dark": "icons/dark/dropbox.png",
+      "exe": [
+        "Dropbox.exe"
+      ],
+      "shortcut_names": []
+    },
+    "duckduckgo": {
+      "display_name": "Duckduckgo",
+      "light": "icons/light/duckduckgo.png",
+      "dark": "icons/dark/duckduckgo.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "ea": {
+      "display_name": "EA app",
+      "light": "icons/light/ea.png",
+      "dark": "icons/dark/ea.png",
+      "exe": [
+        "EADesktop.exe"
+      ],
+      "shortcut_names": []
+    },
+    "epic_games_launcher": {
+      "display_name": "Epic Games Launcher",
+      "light": "icons/light/epic_games_launcher.png",
+      "dark": "icons/dark/epic_games_launcher.png",
+      "exe": [
+        "EpicGamesLauncher.exe"
+      ],
+      "shortcut_names": []
+    },
+    "evernote": {
+      "display_name": "Evernote",
+      "light": "icons/light/evernote.png",
+      "dark": "icons/dark/evernote.png",
+      "exe": [
+        "Evernote.exe"
+      ],
+      "shortcut_names": []
+    },
+    "fan_control": {
+      "display_name": "Fan Control",
+      "light": "icons/light/fan_control.png",
+      "dark": "icons/dark/fan_control.png",
+      "exe": [
+        "FanControl.exe"
+      ],
+      "shortcut_names": []
+    },
+    "feedback": {
+      "display_name": "Feedback Hub",
+      "light": "icons/light/feedback.png",
+      "dark": "icons/dark/feedback.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "figma": {
+      "display_name": "Figma",
+      "light": "icons/light/figma.png",
+      "dark": "icons/dark/figma.png",
+      "exe": [
+        "Figma.exe"
+      ],
+      "shortcut_names": []
+    },
+    "file_explorer": {
+      "display_name": "File Explorer",
+      "light": "icons/light/file_explorer.png",
+      "dark": "icons/dark/file_explorer.png",
+      "exe": [
+        "explorer.exe"
+      ],
+      "shortcut_names": []
+    },
+    "firefox": {
+      "display_name": "Firefox",
+      "light": "icons/light/firefox.png",
+      "dark": "icons/dark/firefox.png",
+      "exe": [
+        "firefox.exe"
+      ],
+      "shortcut_names": []
+    },
+    "floorp": {
+      "display_name": "Floorp",
+      "light": "icons/light/floorp.png",
+      "dark": "icons/dark/floorp.png",
+      "exe": [
+        "floorp.exe"
+      ],
+      "shortcut_names": []
+    },
+    "foxit": {
+      "display_name": "Foxit",
+      "light": "icons/light/foxit.png",
+      "dark": "icons/dark/foxit.png",
+      "exe": [
+        "FoxitPDFReader.exe"
+      ],
+      "shortcut_names": []
+    },
+    "gdrive": {
+      "display_name": "Google Drive",
+      "light": "icons/light/gdrive.png",
+      "dark": "icons/dark/gdrive.png",
+      "exe": [
+        "GoogleDriveFS.exe"
+      ],
+      "shortcut_names": []
+    },
+    "geforce_now": {
+      "display_name": "Geforce Now",
+      "light": "icons/light/geforce_now.png",
+      "dark": "icons/dark/geforce_now.png",
+      "exe": [
+        "GeForceNOW.exe"
+      ],
+      "shortcut_names": []
+    },
+    "get_started": {
+      "display_name": "Get Started",
+      "light": "icons/light/get_started.png",
+      "dark": null,
+      "exe": [],
+      "shortcut_names": []
+    },
+    "github_desktop": {
+      "display_name": "Github Desktop",
+      "light": "icons/light/github_desktop.png",
+      "dark": "icons/dark/github_desktop.png",
+      "exe": [
+        "GitHubDesktop.exe"
+      ],
+      "shortcut_names": []
+    },
+    "gog_galaxy": {
+      "display_name": "GOG Galaxy",
+      "light": "icons/light/gog_galaxy.png",
+      "dark": "icons/dark/gog_galaxy.png",
+      "exe": [
+        "GalaxyClient.exe"
+      ],
+      "shortcut_names": []
+    },
+    "hwmonitor": {
+      "display_name": "Hwmonitor",
+      "light": "icons/light/hwmonitor.png",
+      "dark": "icons/dark/hwmonitor.png",
+      "exe": [
+        "HWMonitor.exe"
+      ],
+      "shortcut_names": []
+    },
+    "libreoffice": {
+      "display_name": "Libreoffice",
+      "light": "icons/light/libreoffice.png",
+      "dark": "icons/dark/libreoffice.png",
+      "exe": [
+        "soffice.exe"
+      ],
+      "shortcut_names": []
+    },
+    "librewolf": {
+      "display_name": "Librewolf",
+      "light": "icons/light/librewolf.png",
+      "dark": "icons/dark/librewolf.png",
+      "exe": [
+        "librewolf.exe"
+      ],
+      "shortcut_names": []
+    },
+    "magnifier": {
+      "display_name": "Magnifier",
+      "light": "icons/light/magnifier.png",
+      "dark": "icons/dark/magnifier.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "malwarebytes": {
+      "display_name": "Malwarebytes",
+      "light": "icons/light/malwarebytes.png",
+      "dark": "icons/dark/malwarebytes.png",
+      "exe": [
+        "mbam.exe"
+      ],
+      "shortcut_names": []
+    },
+    "microsoft_edge": {
+      "display_name": "Microsoft Edge",
+      "light": "icons/light/microsoft_edge.png",
+      "dark": "icons/dark/microsoft_edge.png",
+      "exe": [
+        "msedge.exe"
+      ],
+      "shortcut_names": []
+    },
+    "microsoft_store": {
+      "display_name": "Microsoft Store",
+      "light": "icons/light/microsoft_store.png",
+      "dark": "icons/dark/microsoft_store.png",
+      "exe": [
+        "WinStore.App.exe"
+      ],
+      "shortcut_names": []
+    },
+    "minecraft": {
+      "display_name": "Minecraft",
+      "light": "icons/light/minecraft.png",
+      "dark": "icons/dark/minecraft.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "ms_excel": {
+      "display_name": "Microsoft Excel",
+      "light": "icons/light/ms_excel.png",
+      "dark": "icons/dark/ms_excel.png",
+      "exe": [
+        "EXCEL.EXE"
+      ],
+      "shortcut_names": []
+    },
+    "ms_loop": {
+      "display_name": "Microsoft Loop",
+      "light": null,
+      "dark": "icons/dark/ms_loop.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "ms_planner": {
+      "display_name": "Microsoft Planner",
+      "light": "icons/light/ms_planner.png",
+      "dark": null,
+      "exe": [],
+      "shortcut_names": []
+    },
+    "ms_powerpoint": {
+      "display_name": "Microsoft PowerPoint",
+      "light": "icons/light/ms_powerpoint.png",
+      "dark": "icons/dark/ms_powerpoint.png",
+      "exe": [
+        "POWERPNT.EXE"
+      ],
+      "shortcut_names": []
+    },
+    "ms_visio": {
+      "display_name": "Microsoft Visio",
+      "light": "icons/light/ms_visio.png",
+      "dark": "icons/dark/ms_visio.png",
+      "exe": [
+        "VISIO.EXE"
+      ],
+      "shortcut_names": []
+    },
+    "ms_word": {
+      "display_name": "Microsoft Word",
+      "light": "icons/light/ms_word.png",
+      "dark": "icons/dark/ms_word.png",
+      "exe": [
+        "WINWORD.EXE"
+      ],
+      "shortcut_names": []
+    },
+    "netflix": {
+      "display_name": "Netflix",
+      "light": "icons/light/netflix.png",
+      "dark": "icons/dark/netflix.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "nord_vpn": {
+      "display_name": "Nord Vpn",
+      "light": "icons/light/nord_vpn.png",
+      "dark": "icons/dark/nord_vpn.png",
+      "exe": [
+        "NordVPN.exe"
+      ],
+      "shortcut_names": []
+    },
+    "notepad": {
+      "display_name": "Notepad",
+      "light": "icons/light/notepad.png",
+      "dark": null,
+      "exe": [
+        "Notepad.exe"
+      ],
+      "shortcut_names": []
+    },
+    "notepad++": {
+      "display_name": "Notepad++",
+      "light": "icons/light/notepad++.png",
+      "dark": "icons/dark/notepad++.png",
+      "exe": [
+        "notepad++.exe"
+      ],
+      "shortcut_names": []
+    },
+    "notion": {
+      "display_name": "Notion",
+      "light": "icons/light/notion.png",
+      "dark": "icons/dark/notion.png",
+      "exe": [
+        "Notion.exe"
+      ],
+      "shortcut_names": []
+    },
+    "nvidia": {
+      "display_name": "NVIDIA App",
+      "light": "icons/light/nvidia.png",
+      "dark": "icons/dark/nvidia.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "obs": {
+      "display_name": "OBS Studio",
+      "light": "icons/light/obs.png",
+      "dark": "icons/dark/obs.png",
+      "exe": [
+        "obs64.exe"
+      ],
+      "shortcut_names": []
+    },
+    "obsidian": {
+      "display_name": "Obsidian",
+      "light": "icons/light/obsidian.png",
+      "dark": "icons/dark/obsidian.png",
+      "exe": [
+        "Obsidian.exe"
+      ],
+      "shortcut_names": []
+    },
+    "onedrive": {
+      "display_name": "Onedrive",
+      "light": "icons/light/onedrive.png",
+      "dark": "icons/dark/onedrive.png",
+      "exe": [
+        "OneDrive.exe"
+      ],
+      "shortcut_names": []
+    },
+    "onenote": {
+      "display_name": "Onenote",
+      "light": "icons/light/onenote.png",
+      "dark": "icons/dark/onenote.png",
+      "exe": [
+        "ONENOTE.EXE"
+      ],
+      "shortcut_names": []
+    },
+    "onlyoffice": {
+      "display_name": "Onlyoffice",
+      "light": "icons/light/onlyoffice.png",
+      "dark": "icons/dark/onlyoffice.png",
+      "exe": [
+        "DesktopEditors.exe"
+      ],
+      "shortcut_names": []
+    },
+    "opera": {
+      "display_name": "Opera",
+      "light": "icons/light/opera.png",
+      "dark": "icons/dark/opera.png",
+      "exe": [
+        "opera.exe"
+      ],
+      "shortcut_names": []
+    },
+    "opera_gx": {
+      "display_name": "Opera Gx",
+      "light": "icons/light/opera_gx.png",
+      "dark": "icons/dark/opera_gx.png",
+      "exe": [
+        "opera_gx.exe"
+      ],
+      "shortcut_names": []
+    },
+    "outlook": {
+      "display_name": "Outlook",
+      "light": "icons/light/outlook.png",
+      "dark": "icons/dark/outlook.png",
+      "exe": [
+        "OUTLOOK.EXE"
+      ],
+      "shortcut_names": []
+    },
+    "paint": {
+      "display_name": "Paint",
+      "light": "icons/light/paint.png",
+      "dark": null,
+      "exe": [
+        "mspaint.exe"
+      ],
+      "shortcut_names": []
+    },
+    "peazip": {
+      "display_name": "Peazip",
+      "light": "icons/light/peazip.png",
+      "dark": "icons/dark/peazip.png",
+      "exe": [
+        "peazip.exe"
+      ],
+      "shortcut_names": []
+    },
+    "powershell": {
+      "display_name": "Powershell",
+      "light": "icons/light/powershell.png",
+      "dark": "icons/dark/powershell.png",
+      "exe": [
+        "powershell.exe",
+        "pwsh.exe"
+      ],
+      "shortcut_names": []
+    },
+    "powertoys": {
+      "display_name": "Microsoft PowerToys",
+      "light": "icons/light/powertoys.png",
+      "dark": "icons/dark/powertoys.png",
+      "exe": [
+        "PowerToys.exe"
+      ],
+      "shortcut_names": []
+    },
+    "proton_vpn": {
+      "display_name": "Proton Vpn",
+      "light": "icons/light/proton_vpn.png",
+      "dark": "icons/dark/proton_vpn.png",
+      "exe": [
+        "ProtonVPN.exe"
+      ],
+      "shortcut_names": []
+    },
+    "remote_desktop": {
+      "display_name": "Remote Desktop Connection",
+      "light": "icons/light/remote_desktop.png",
+      "dark": "icons/dark/remote_desktop.png",
+      "exe": [
+        "mstsc.exe"
+      ],
+      "shortcut_names": []
+    },
+    "riot_client": {
+      "display_name": "Riot Client",
+      "light": "icons/light/riot_client.png",
+      "dark": "icons/dark/riot_client.png",
+      "exe": [
+        "RiotClientServices.exe"
+      ],
+      "shortcut_names": []
+    },
+    "rockstar_games_launcher": {
+      "display_name": "Rockstar Games Launcher",
+      "light": "icons/light/rockstar_games_launcher.png",
+      "dark": "icons/dark/rockstar_games_launcher.png",
+      "exe": [
+        "Launcher.exe"
+      ],
+      "shortcut_names": []
+    },
+    "settings": {
+      "display_name": "Settings",
+      "light": "icons/light/settings.png",
+      "dark": null,
+      "exe": [],
+      "shortcut_names": []
+    },
+    "signal": {
+      "display_name": "Signal",
+      "light": "icons/light/signal.png",
+      "dark": "icons/dark/signal.png",
+      "exe": [
+        "Signal.exe"
+      ],
+      "shortcut_names": []
+    },
+    "slack": {
+      "display_name": "Slack",
+      "light": "icons/light/slack.png",
+      "dark": "icons/dark/slack.png",
+      "exe": [
+        "slack.exe"
+      ],
+      "shortcut_names": []
+    },
+    "sound_recorder": {
+      "display_name": "Sound Recorder",
+      "light": "icons/light/sound_recorder.png",
+      "dark": "icons/dark/sound_recorder.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "spotify": {
+      "display_name": "Spotify",
+      "light": "icons/light/spotify.png",
+      "dark": "icons/dark/spotify.png",
+      "exe": [
+        "Spotify.exe"
+      ],
+      "shortcut_names": []
+    },
+    "steam": {
+      "display_name": "Steam",
+      "light": "icons/light/steam.png",
+      "dark": "icons/dark/steam.png",
+      "exe": [
+        "steam.exe"
+      ],
+      "shortcut_names": []
+    },
+    "sticky_notes": {
+      "display_name": "Sticky Notes",
+      "light": "icons/light/sticky_notes.png",
+      "dark": "icons/dark/sticky_notes.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "streamlabs": {
+      "display_name": "Streamlabs",
+      "light": "icons/light/streamlabs.png",
+      "dark": "icons/dark/streamlabs.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "task_manager": {
+      "display_name": "Task Manager",
+      "light": "icons/light/task_manager.png",
+      "dark": "icons/dark/task_manager.png",
+      "exe": [
+        "Taskmgr.exe"
+      ],
+      "shortcut_names": []
+    },
+    "teams": {
+      "display_name": "Teams",
+      "light": "icons/light/teams.png",
+      "dark": "icons/dark/teams.png",
+      "exe": [
+        "ms-teams.exe",
+        "Teams.exe"
+      ],
+      "shortcut_names": []
+    },
+    "telegram": {
+      "display_name": "Telegram",
+      "light": "icons/light/telegram.png",
+      "dark": "icons/dark/telegram.png",
+      "exe": [
+        "Telegram.exe"
+      ],
+      "shortcut_names": []
+    },
+    "terminal": {
+      "display_name": "Windows Terminal",
+      "light": "icons/light/terminal.png",
+      "dark": "icons/dark/terminal.png",
+      "exe": [
+        "WindowsTerminal.exe"
+      ],
+      "shortcut_names": []
+    },
+    "todo": {
+      "display_name": "Microsoft To Do",
+      "light": "icons/light/todo.png",
+      "dark": "icons/dark/todo.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "tor": {
+      "display_name": "Tor",
+      "light": "icons/light/tor.png",
+      "dark": "icons/dark/tor.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "ubisoft_connect": {
+      "display_name": "Ubisoft Connect",
+      "light": "icons/light/ubisoft_connect.png",
+      "dark": "icons/dark/ubisoft_connect.png",
+      "exe": [
+        "UbisoftConnect.exe"
+      ],
+      "shortcut_names": []
+    },
+    "vivaldi": {
+      "display_name": "Vivaldi",
+      "light": "icons/light/vivaldi.png",
+      "dark": "icons/dark/vivaldi.png",
+      "exe": [
+        "vivaldi.exe"
+      ],
+      "shortcut_names": []
+    },
+    "vlc": {
+      "display_name": "Vlc",
+      "light": "icons/light/vlc.png",
+      "dark": "icons/dark/vlc.png",
+      "exe": [
+        "vlc.exe"
+      ],
+      "shortcut_names": []
+    },
+    "vs": {
+      "display_name": "Visual Studio",
+      "light": "icons/light/vs.png",
+      "dark": "icons/dark/vs.png",
+      "exe": [
+        "devenv.exe"
+      ],
+      "shortcut_names": []
+    },
+    "vs_code": {
+      "display_name": "Visual Studio Code",
+      "light": "icons/light/vs_code.png",
+      "dark": "icons/dark/vs_code.png",
+      "exe": [
+        "Code.exe"
+      ],
+      "shortcut_names": []
+    },
+    "whatsapp": {
+      "display_name": "Whatsapp",
+      "light": "icons/light/whatsapp.png",
+      "dark": "icons/dark/whatsapp.png",
+      "exe": [
+        "WhatsApp.exe"
+      ],
+      "shortcut_names": []
+    },
+    "windows_backup": {
+      "display_name": "Windows Backup",
+      "light": "icons/light/windows_backup.png",
+      "dark": null,
+      "exe": [],
+      "shortcut_names": []
+    },
+    "winrar": {
+      "display_name": "Winrar",
+      "light": "icons/light/winrar.png",
+      "dark": "icons/dark/winrar.png",
+      "exe": [
+        "WinRAR.exe"
+      ],
+      "shortcut_names": []
+    },
+    "wondershare_filmora": {
+      "display_name": "Wondershare Filmora",
+      "light": "icons/light/wondershare_filmora.png",
+      "dark": "icons/dark/wondershare_filmora.png",
+      "exe": [],
+      "shortcut_names": []
+    },
+    "wpsoffice": {
+      "display_name": "WPS Office",
+      "light": "icons/light/wpsoffice.png",
+      "dark": "icons/dark/wpsoffice.png",
+      "exe": [
+        "wps.exe",
+        "et.exe",
+        "wpp.exe"
+      ],
+      "shortcut_names": []
+    },
+    "xbox": {
+      "display_name": "Xbox",
+      "light": "icons/light/xbox.png",
+      "dark": "icons/dark/xbox.png",
+      "exe": [
+        "XboxApp.exe"
+      ],
+      "shortcut_names": []
+    },
+    "xbox_game_bar": {
+      "display_name": "Xbox Game Bar",
+      "light": "icons/light/xbox_game_bar.png",
+      "dark": null,
+      "exe": [],
+      "shortcut_names": []
+    },
+    "zen": {
+      "display_name": "Zen Browser",
+      "light": "icons/light/zen.png",
+      "dark": "icons/dark/zen.png",
+      "exe": [
+        "zen.exe"
+      ],
+      "shortcut_names": []
+    },
+    "zoom": {
+      "display_name": "Zoom",
+      "light": "icons/light/zoom.png",
+      "dark": "icons/dark/zoom.png",
+      "exe": [
+        "Zoom.exe"
+      ],
+      "shortcut_names": []
+    }
+  }
+}

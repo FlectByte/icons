@@ -1,0 +1,114 @@
+key,display_name,light_artwork,dark_artwork,coverage
+7zip,7-Zip,icons/light/7zip.png,icons/dark/7zip.png,both
+adobe_acrobat_reader,Adobe Acrobat Reader,icons/light/adobe_acrobat_reader.png,icons/dark/adobe_acrobat_reader.png,both
+adobe_after_effects,Adobe After Effects,icons/light/adobe_after_effects.png,icons/dark/adobe_after_effects.png,both
+adobe_creative_cloud,Adobe Creative Cloud,icons/light/adobe_creative_cloud.png,icons/dark/adobe_creative_cloud.png,both
+adobe_illustrator,Adobe Illustrator,icons/light/adobe_illustrator.png,icons/dark/adobe_illustrator.png,both
+adobe_lightroom,Adobe Lightroom,icons/light/adobe_lightroom.png,icons/dark/adobe_lightroom.png,both
+adobe_photoshop,Adobe Photoshop,icons/light/adobe_photoshop.png,icons/dark/adobe_photoshop.png,both
+adobe_premiere_pro,Adobe Premiere Pro,icons/light/adobe_premiere_pro.png,icons/dark/adobe_premiere_pro.png,both
+amazon_prime_video,Amazon Prime Video,icons/light/amazon_prime_video.png,icons/dark/amazon_prime_video.png,both
+android_studio,Android Studio,icons/light/android_studio.png,icons/dark/android_studio.png,both
+apple_music,Apple Music,icons/light/apple_music.png,icons/dark/apple_music.png,both
+arc,Arc,icons/light/arc.png,icons/dark/arc.png,both
+audacity,Audacity,icons/light/audacity.png,icons/dark/audacity.png,both
+balena_etcher,Balena Etcher,icons/light/balena_etcher.png,icons/dark/balena_etcher.png,both
+battle.net,Battle.Net,icons/light/battle.net.png,icons/dark/battle.net.png,both
+blender,Blender,icons/light/blender.png,icons/dark/blender.png,both
+brave,Brave,icons/light/brave.png,icons/dark/brave.png,both
+calculator,Calculator,icons/light/calculator.png,icons/dark/calculator.png,both
+camera,Camera,icons/light/camera.png,icons/dark/camera.png,both
+canva,Canva,icons/light/canva.png,icons/dark/canva.png,both
+capcut,Capcut,icons/light/capcut.png,icons/dark/capcut.png,both
+character_map,Character Map,icons/light/character_map.png,icons/dark/character_map.png,both
+chrome,Chrome,icons/light/chrome.png,icons/dark/chrome.png,both
+clipchamp,Clipchamp,icons/light/clipchamp.png,,light only
+clock,Clock,icons/light/clock.png,icons/dark/clock.png,both
+command_prompt,Command Prompt,icons/light/command_prompt.png,icons/dark/command_prompt.png,both
+cpuz,CPU-Z,icons/light/cpuz.png,icons/dark/cpuz.png,both
+cursor,Cursor,icons/light/cursor.png,icons/dark/cursor.png,both
+davinci,DaVinci Resolve,icons/light/davinci.png,icons/dark/davinci.png,both
+defender,Windows Security,icons/light/defender.png,icons/dark/defender.png,both
+discord,Discord,icons/light/discord.png,icons/dark/discord.png,both
+disney+,Disney+,icons/light/disney+.png,icons/dark/disney+.png,both
+dropbox,Dropbox,icons/light/dropbox.png,icons/dark/dropbox.png,both
+duckduckgo,Duckduckgo,icons/light/duckduckgo.png,icons/dark/duckduckgo.png,both
+ea,EA app,icons/light/ea.png,icons/dark/ea.png,both
+epic_games_launcher,Epic Games Launcher,icons/light/epic_games_launcher.png,icons/dark/epic_games_launcher.png,both
+evernote,Evernote,icons/light/evernote.png,icons/dark/evernote.png,both
+fan_control,Fan Control,icons/light/fan_control.png,icons/dark/fan_control.png,both
+feedback,Feedback Hub,icons/light/feedback.png,icons/dark/feedback.png,both
+figma,Figma,icons/light/figma.png,icons/dark/figma.png,both
+file_explorer,File Explorer,icons/light/file_explorer.png,icons/dark/file_explorer.png,both
+firefox,Firefox,icons/light/firefox.png,icons/dark/firefox.png,both
+floorp,Floorp,icons/light/floorp.png,icons/dark/floorp.png,both
+foxit,Foxit,icons/light/foxit.png,icons/dark/foxit.png,both
+gdrive,Google Drive,icons/light/gdrive.png,icons/dark/gdrive.png,both
+geforce_now,Geforce Now,icons/light/geforce_now.png,icons/dark/geforce_now.png,both
+get_started,Get Started,icons/light/get_started.png,,light only
+github_desktop,Github Desktop,icons/light/github_desktop.png,icons/dark/github_desktop.png,both
+gog_galaxy,GOG Galaxy,icons/light/gog_galaxy.png,icons/dark/gog_galaxy.png,both
+hwmonitor,Hwmonitor,icons/light/hwmonitor.png,icons/dark/hwmonitor.png,both
+libreoffice,Libreoffice,icons/light/libreoffice.png,icons/dark/libreoffice.png,both
+librewolf,Librewolf,icons/light/librewolf.png,icons/dark/librewolf.png,both
+magnifier,Magnifier,icons/light/magnifier.png,icons/dark/magnifier.png,both
+malwarebytes,Malwarebytes,icons/light/malwarebytes.png,icons/dark/malwarebytes.png,both
+microsoft_edge,Microsoft Edge,icons/light/microsoft_edge.png,icons/dark/microsoft_edge.png,both
+microsoft_store,Microsoft Store,icons/light/microsoft_store.png,icons/dark/microsoft_store.png,both
+minecraft,Minecraft,icons/light/minecraft.png,icons/dark/minecraft.png,both
+ms_excel,Microsoft Excel,icons/light/ms_excel.png,icons/dark/ms_excel.png,both
+ms_loop,Microsoft Loop,,icons/dark/ms_loop.png,dark only
+ms_planner,Microsoft Planner,icons/light/ms_planner.png,,light only
+ms_powerpoint,Microsoft PowerPoint,icons/light/ms_powerpoint.png,icons/dark/ms_powerpoint.png,both
+ms_visio,Microsoft Visio,icons/light/ms_visio.png,icons/dark/ms_visio.png,both
+ms_word,Microsoft Word,icons/light/ms_word.png,icons/dark/ms_word.png,both
+netflix,Netflix,icons/light/netflix.png,icons/dark/netflix.png,both
+nord_vpn,Nord Vpn,icons/light/nord_vpn.png,icons/dark/nord_vpn.png,both
+notepad,Notepad,icons/light/notepad.png,,light only
+notepad++,Notepad++,icons/light/notepad++.png,icons/dark/notepad++.png,both
+notion,Notion,icons/light/notion.png,icons/dark/notion.png,both
+nvidia,NVIDIA App,icons/light/nvidia.png,icons/dark/nvidia.png,both
+obs,OBS Studio,icons/light/obs.png,icons/dark/obs.png,both
+obsidian,Obsidian,icons/light/obsidian.png,icons/dark/obsidian.png,both
+onedrive,Onedrive,icons/light/onedrive.png,icons/dark/onedrive.png,both
+onenote,Onenote,icons/light/onenote.png,icons/dark/onenote.png,both
+onlyoffice,Onlyoffice,icons/light/onlyoffice.png,icons/dark/onlyoffice.png,both
+opera,Opera,icons/light/opera.png,icons/dark/opera.png,both
+opera_gx,Opera Gx,icons/light/opera_gx.png,icons/dark/opera_gx.png,both
+outlook,Outlook,icons/light/outlook.png,icons/dark/outlook.png,both
+paint,Paint,icons/light/paint.png,,light only
+peazip,Peazip,icons/light/peazip.png,icons/dark/peazip.png,both
+powershell,Powershell,icons/light/powershell.png,icons/dark/powershell.png,both
+powertoys,Microsoft PowerToys,icons/light/powertoys.png,icons/dark/powertoys.png,both
+proton_vpn,Proton Vpn,icons/light/proton_vpn.png,icons/dark/proton_vpn.png,both
+remote_desktop,Remote Desktop Connection,icons/light/remote_desktop.png,icons/dark/remote_desktop.png,both
+riot_client,Riot Client,icons/light/riot_client.png,icons/dark/riot_client.png,both
+rockstar_games_launcher,Rockstar Games Launcher,icons/light/rockstar_games_launcher.png,icons/dark/rockstar_games_launcher.png,both
+settings,Settings,icons/light/settings.png,,light only
+signal,Signal,icons/light/signal.png,icons/dark/signal.png,both
+slack,Slack,icons/light/slack.png,icons/dark/slack.png,both
+sound_recorder,Sound Recorder,icons/light/sound_recorder.png,icons/dark/sound_recorder.png,both
+spotify,Spotify,icons/light/spotify.png,icons/dark/spotify.png,both
+steam,Steam,icons/light/steam.png,icons/dark/steam.png,both
+sticky_notes,Sticky Notes,icons/light/sticky_notes.png,icons/dark/sticky_notes.png,both
+streamlabs,Streamlabs,icons/light/streamlabs.png,icons/dark/streamlabs.png,both
+task_manager,Task Manager,icons/light/task_manager.png,icons/dark/task_manager.png,both
+teams,Teams,icons/light/teams.png,icons/dark/teams.png,both
+telegram,Telegram,icons/light/telegram.png,icons/dark/telegram.png,both
+terminal,Windows Terminal,icons/light/terminal.png,icons/dark/terminal.png,both
+todo,Microsoft To Do,icons/light/todo.png,icons/dark/todo.png,both
+tor,Tor,icons/light/tor.png,icons/dark/tor.png,both
+ubisoft_connect,Ubisoft Connect,icons/light/ubisoft_connect.png,icons/dark/ubisoft_connect.png,both
+vivaldi,Vivaldi,icons/light/vivaldi.png,icons/dark/vivaldi.png,both
+vlc,Vlc,icons/light/vlc.png,icons/dark/vlc.png,both
+vs,Visual Studio,icons/light/vs.png,icons/dark/vs.png,both
+vs_code,Visual Studio Code,icons/light/vs_code.png,icons/dark/vs_code.png,both
+whatsapp,Whatsapp,icons/light/whatsapp.png,icons/dark/whatsapp.png,both
+windows_backup,Windows Backup,icons/light/windows_backup.png,,light only
+winrar,Winrar,icons/light/winrar.png,icons/dark/winrar.png,both
+wondershare_filmora,Wondershare Filmora,icons/light/wondershare_filmora.png,icons/dark/wondershare_filmora.png,both
+wpsoffice,WPS Office,icons/light/wpsoffice.png,icons/dark/wpsoffice.png,both
+xbox,Xbox,icons/light/xbox.png,icons/dark/xbox.png,both
+xbox_game_bar,Xbox Game Bar,icons/light/xbox_game_bar.png,,light only
+zen,Zen Browser,icons/light/zen.png,icons/dark/zen.png,both
+zoom,Zoom,icons/light/zoom.png,icons/dark/zoom.png,both
